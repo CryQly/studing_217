@@ -119,7 +119,7 @@ class Cinema:
             raise ValueError(f"сеанс {session} не найден")
         sess = self.sessions[session]
         if sess.start is not None and self.time >= sess.start:
-            raise ValueError("сеанс уже начался")
+            raise ValueError("сеанс уже начался, бронирование недоступно")
         self.expire()
         places = self.parse_places(places_str)
         if len(set(places)) != len(places):
