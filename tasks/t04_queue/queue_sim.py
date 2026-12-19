@@ -66,7 +66,7 @@ class Simulator:
             free = self._free_cashiers(t)
             if not free:
                 break
-            free.sort(key=lambda c: c.number)
+            free.sort(key=lambda c: (c.busy_until, c.number))
             c = free[0]
             cust = self.queue[self.queue_head]
             self.queue_head += 1
