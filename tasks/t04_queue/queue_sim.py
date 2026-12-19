@@ -122,6 +122,7 @@ class Simulator:
             lines.append(f"Результаты симуляции (семя: {self.seed}):")
         else:
             lines.append("Результаты симуляции:")
+	lines.append("DEBUG")
         lines.append("")
         lines.append("Общая статистика:")
         lines.append(f"  Всего пришло покупателей: {fmt_num(self.total_arrived)}")
